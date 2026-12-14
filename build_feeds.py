@@ -7,7 +7,7 @@ import os
 import re
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape
 
 FIELDS = ["input", "output", "cache_read", "batch_input", "batch_output"]
@@ -117,6 +117,15 @@ def main():
     for p in providers:
         with open(os.path.join(out, f"{slug(p)}.atom"), "w", encoding="utf-8") as f:
             f.write(atom(p, [e for e in events if e["provider"] == p], updated))
+    # Freshness contract: rebuilt every 6 hours; a watchdog re-runs the build if no run succeeded in ~6 hours.
+    # "updated" is the last price change; "generated_utc" is when this build ran. Stale after stale_after_utc.
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    with open(os.path.join(out, "manifest.json"), "w", encoding="utf-8") as f:
+        json.dump({"name": "llm-price-feeds", "generated_utc": now.isoformat().replace("+00:00", "Z"), "updated": updated,
+                   "refresh_interval_minutes": 360,
+                   "stale_after_utc": (now + timedelta(hours=12)).isoformat().replace("+00:00", "Z"),
+                   "events": len(events), "providers": len(providers),
+                   "files": ["changes.json", "all.atom"] + [f"{slug(p)}.atom" for p in providers]}, f, indent=1)
     print(len(vs), "versions", len(events), "events", len(providers), "providers")
 
 
