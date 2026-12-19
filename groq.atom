@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: groq</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for groq. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/groq.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/groq.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>qwen/qwen3.8-27b: newly listed at $0.8 in / $4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/qwen/qwen3.8-27b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/groq/qwen/qwen3.8-27b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;qwen/qwen3.8-27b: newly listed at $0.8 in / $4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: groq. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-safeguard-20b: newly listed at $0.075 in / $0.3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-safeguard-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/groq/openai/gpt-oss-safeguard-20b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-safeguard-20b: newly listed at $0.075 in / $0.3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: groq. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-20b: newly listed at $0.075 in / $0.3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/groq/openai/gpt-oss-20b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-20b: newly listed at $0.075 in / $0.3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: groq. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-120b: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-120b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/groq/openai/gpt-oss-120b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: groq. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta-llama/llama-prompt-guard-2-86m: newly listed at $0.04 in / $0.04 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/meta-llama/llama-prompt-guard-2-86m?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/groq/meta-llama/llama-prompt-guard-2-86m/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;meta-llama/llama-prompt-guard-2-86m: newly listed at $0.04 in / $0.04 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: groq. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta-llama/llama-prompt-guard-2-22m: newly listed at $0.03 in / $0.03 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/meta-llama/llama-prompt-guard-2-22m?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/groq/meta-llama/llama-prompt-guard-2-22m/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;meta-llama/llama-prompt-guard-2-22m: newly listed at $0.03 in / $0.03 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: groq. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

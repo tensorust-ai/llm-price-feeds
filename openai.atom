@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: openai</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for openai. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/openai.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/openai.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>gpt-6.3-astra-healthcare: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.3-astra-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/af0c4db4671e/openai/gpt-6.3-astra-healthcare/added</id>
+<updated>2026-12-14T02:02:00Z</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.3-astra-healthcare: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.3-astra: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.3-astra?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/af0c4db4671e/openai/gpt-6.3-astra/added</id>
+<updated>2026-12-14T02:02:00Z</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.3-astra: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.1-terra-healthcare: newly listed at $1 in / $5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.1-terra-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/af0c4db4671e/openai/gpt-6.1-terra-healthcare/added</id>
+<updated>2026-12-14T02:02:00Z</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.1-terra-healthcare: newly listed at $1 in / $5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-luna-healthcare: newly listed at $0.1 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-luna-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/af0c4db4671e/openai/gpt-6-luna-healthcare/added</id>
+<updated>2026-12-14T02:02:00Z</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-luna-healthcare: newly listed at $0.1 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.2-sol-healthcare: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.2-sol-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-6.2-sol-healthcare/added</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.2-sol-healthcare: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.2-astra-healthcare: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.2-astra-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-6.2-astra-healthcare/added</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.2-astra-healthcare: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.1-sol-healthcare: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.1-sol-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-6.1-sol-healthcare/added</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.1-sol-healthcare: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-astra-healthcare: newly listed at $10 in / $50 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-astra-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-6-astra-healthcare/added</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-astra-healthcare: newly listed at $10 in / $50 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-5.6-sol: input price raised from $4 to $5 per 1M tokens (+25%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-5.6-sol?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-5.6-sol/input</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-5.6-sol: input price raised from $4 to $5 per 1M tokens (+25%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-5.6-sol: output price raised from $20 to $30 per 1M tokens (+50%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-5.6-sol?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-5.6-sol/output</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-5.6-sol: output price raised from $20 to $30 per 1M tokens (+50%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-5.6-sol: cached input price raised from $0.4 to $0.5 per 1M tokens (+25%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-5.6-sol?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-5.6-sol/cache_read</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-5.6-sol: cached input price raised from $0.4 to $0.5 per 1M tokens (+25%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-5.6-sol: batch input price raised from $2 to $2.5 per 1M tokens (+25%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-5.6-sol?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-5.6-sol/batch_input</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-5.6-sol: batch input price raised from $2 to $2.5 per 1M tokens (+25%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-5.6-sol: batch output price raised from $10 to $15 per 1M tokens (+50%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-5.6-sol?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/openai/gpt-5.6-sol/batch_output</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-5.6-sol: batch output price raised from $10 to $15 per 1M tokens (+50%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.2-sol: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.2-sol?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b999d1758f40/openai/gpt-6.2-sol/added</id>
+<updated>2026-11-17T21:03:49-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.2-sol: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.2-astra-law: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.2-astra-law?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b999d1758f40/openai/gpt-6.2-astra-law/added</id>
+<updated>2026-11-17T21:03:49-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.2-astra-law: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.2-astra: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.2-astra?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b999d1758f40/openai/gpt-6.2-astra/added</id>
+<updated>2026-11-17T21:03:49-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.2-astra: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-rosalind: input price cut from $15 to $10 per 1M tokens (-33.3%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-rosalind?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b999d1758f40/openai/gpt-6-rosalind/input</id>
+<updated>2026-11-17T21:03:49-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-rosalind: input price cut from $15 to $10 per 1M tokens (-33.3%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-rosalind: output price cut from $75 to $50 per 1M tokens (-33.3%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-rosalind?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b999d1758f40/openai/gpt-6-rosalind/output</id>
+<updated>2026-11-17T21:03:49-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-rosalind: output price cut from $75 to $50 per 1M tokens (-33.3%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-rosalind: cached input price cut from $1.5 to $1 per 1M tokens (-33.3%)</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-rosalind?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b999d1758f40/openai/gpt-6-rosalind/cache_read</id>
+<updated>2026-11-17T21:03:49-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-rosalind: cached input price cut from $1.5 to $1 per 1M tokens (-33.3%).&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-rosalind-research: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-rosalind-research?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-rosalind-research/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-rosalind-research: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-rosalind-discovery: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-rosalind-discovery?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-rosalind-discovery/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-rosalind-discovery: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.1-terra: newly listed at $1 in / $5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.1-terra?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-6.1-terra/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.1-terra: newly listed at $1 in / $5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-rosalind: newly listed at $15 in / $75 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-rosalind?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-6-rosalind/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-rosalind: newly listed at $15 in / $75 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-cyber: newly listed at $20 in / $100 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-cyber?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-6-cyber/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-cyber: newly listed at $20 in / $100 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6-astra-law: newly listed at $10 in / $50 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6-astra-law?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-6-astra-law/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6-astra-law: newly listed at $10 in / $50 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-5.5-cyber-preview: newly listed at $12.5 in / $75 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-5.5-cyber-preview?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/openai/gpt-5.5-cyber-preview/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-5.5-cyber-preview: newly listed at $12.5 in / $75 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: openai. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

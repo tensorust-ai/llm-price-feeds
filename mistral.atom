@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: mistral</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for mistral. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/mistral.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/mistral.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>zai-glm-5-3-flash: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/zai-glm-5-3-flash?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/zai-glm-5-3-flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;zai-glm-5-3-flash: newly listed at $0.15 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>zai-glm-5-3: newly listed at $1.4 in / $4.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/zai-glm-5-3?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/zai-glm-5-3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;zai-glm-5-3: newly listed at $1.4 in / $4.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral-small-2603: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/mistral-small-2603?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/mistral-small-2603/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;mistral-small-2603: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral-large-4: newly listed at $0.7 in / $2.1 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/mistral-large-4?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/mistral-large-4/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;mistral-large-4: newly listed at $0.7 in / $2.1 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral-embed-2312: newly listed</title>
+<link href="https://prices.tensorust.com/models/mistral/mistral-embed-2312?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/mistral-embed-2312/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;mistral-embed-2312: newly listed.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ministral-8b-2512: newly listed at $0.15 in / $0.15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/ministral-8b-2512?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/ministral-8b-2512/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;ministral-8b-2512: newly listed at $0.15 in / $0.15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ministral-3b-2512: newly listed at $0.1 in / $0.1 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/ministral-3b-2512?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/ministral-3b-2512/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;ministral-3b-2512: newly listed at $0.1 in / $0.1 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ministral-14b-2512: newly listed at $0.2 in / $0.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/ministral-14b-2512?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/ministral-14b-2512/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;ministral-14b-2512: newly listed at $0.2 in / $0.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek-v4-1-flash-1017: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/deepseek-v4-1-flash-1017?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/deepseek-v4-1-flash-1017/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;deepseek-v4-1-flash-1017: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>codestral-embed-2505: newly listed</title>
+<link href="https://prices.tensorust.com/models/mistral/codestral-embed-2505?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/codestral-embed-2505/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;codestral-embed-2505: newly listed.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>codestral-2508: newly listed at $0.3 in / $0.9 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/mistral/codestral-2508?channel=feed-mistral&amp;utm_source=feed-mistral&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/mistral/codestral-2508/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="mistral"/>
+<content type="html">&lt;p&gt;codestral-2508: newly listed at $0.3 in / $0.9 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: mistral. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-mistral&amp;amp;utm_source=feed-mistral&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

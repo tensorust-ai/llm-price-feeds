@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: together</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for together. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/together.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/together.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>zai-org/GLM-5.3-Flash: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/zai-org/GLM-5.3-Flash?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/zai-org/GLM-5.3-Flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;zai-org/GLM-5.3-Flash: newly listed at $0.15 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>zai-org/GLM-5.3: newly listed at $1.4 in / $4.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/zai-org/GLM-5.3?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/zai-org/GLM-5.3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;zai-org/GLM-5.3: newly listed at $1.4 in / $4.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>zai-org/GLM-5.2: newly listed at $1.4 in / $4.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/zai-org/GLM-5.2?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/zai-org/GLM-5.2/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;zai-org/GLM-5.2: newly listed at $1.4 in / $4.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>thinkingmachines/Inkling-2-Small: newly listed at $0.3 in / $1 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/thinkingmachines/Inkling-2-Small?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/thinkingmachines/Inkling-2-Small/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;thinkingmachines/Inkling-2-Small: newly listed at $0.3 in / $1 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>ricursive-ai/Ripple-65B-Preview: newly listed at $0.2 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/ricursive-ai/Ripple-65B-Preview?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/ricursive-ai/Ripple-65B-Preview/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;ricursive-ai/Ripple-65B-Preview: newly listed at $0.2 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>reflection/Beam-1.0-501B-A23B: newly listed at $0.4 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/reflection/Beam-1.0-501B-A23B?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/reflection/Beam-1.0-501B-A23B/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;reflection/Beam-1.0-501B-A23B: newly listed at $0.4 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-120b: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/openai/gpt-oss-120b?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/openai/gpt-oss-120b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>nvidia/NVIDIA-Nemotron-3.5-Super-VL: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/nvidia/NVIDIA-Nemotron-3.5-Super-VL?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/nvidia/NVIDIA-Nemotron-3.5-Super-VL/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;nvidia/NVIDIA-Nemotron-3.5-Super-VL: newly listed at $0.15 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>moonshotai/Kimi-K3.1-Pro: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/moonshotai/Kimi-K3.1-Pro?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/moonshotai/Kimi-K3.1-Pro/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;moonshotai/Kimi-K3.1-Pro: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>moonshotai/Kimi-K3: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/moonshotai/Kimi-K3?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/moonshotai/Kimi-K3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;moonshotai/Kimi-K3: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta-models/Muse-Spark-Open-816B-A42B: newly listed at $1.25 in / $4.25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/meta-models/Muse-Spark-Open-816B-A42B?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/meta-models/Muse-Spark-Open-816B-A42B/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;meta-models/Muse-Spark-Open-816B-A42B: newly listed at $1.25 in / $4.25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta-models/Muse-Glimmer-30B: newly listed at $0.35 in / $1.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/meta-models/Muse-Glimmer-30B?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/meta-models/Muse-Glimmer-30B/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;meta-models/Muse-Glimmer-30B: newly listed at $0.35 in / $1.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>elorian-labs/glimpse-1.0: newly listed at $0.6 in / $3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/elorian-labs/glimpse-1.0?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/elorian-labs/glimpse-1.0/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;elorian-labs/glimpse-1.0: newly listed at $0.6 in / $3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek-ai/DeepSeek-V4.1-Flash-1017: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/deepseek-ai/DeepSeek-V4.1-Flash-1017?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/deepseek-ai/DeepSeek-V4.1-Flash-1017/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;deepseek-ai/DeepSeek-V4.1-Flash-1017: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek-ai/DeepSeek-V4.1-Flash: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/deepseek-ai/DeepSeek-V4.1-Flash?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/deepseek-ai/DeepSeek-V4.1-Flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;deepseek-ai/DeepSeek-V4.1-Flash: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek-ai/DeepSeek-V4-Pro-0813: newly listed at $1.32 in / $3.96 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/deepseek-ai/DeepSeek-V4-Pro-0813?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/deepseek-ai/DeepSeek-V4-Pro-0813/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;deepseek-ai/DeepSeek-V4-Pro-0813: newly listed at $1.32 in / $3.96 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Qwen/Qwen3.8-Flash: newly listed at $0.15 in / $0.47 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/Qwen/Qwen3.8-Flash?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/Qwen/Qwen3.8-Flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;Qwen/Qwen3.8-Flash: newly listed at $0.15 in / $0.47 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Qwen/Qwen3.7-Plus: newly listed at $0.32 in / $1.28 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/Qwen/Qwen3.7-Plus?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/Qwen/Qwen3.7-Plus/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;Qwen/Qwen3.7-Plus: newly listed at $0.32 in / $1.28 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Qwen/Qwen3.7-Max: newly listed at $2.5 in / $7.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/Qwen/Qwen3.7-Max?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/Qwen/Qwen3.7-Max/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;Qwen/Qwen3.7-Max: newly listed at $2.5 in / $7.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Qwen/Qwen3.6-Plus: newly listed at $0.5 in / $3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/Qwen/Qwen3.6-Plus?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/Qwen/Qwen3.6-Plus/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;Qwen/Qwen3.6-Plus: newly listed at $0.5 in / $3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>Qwen/Qwen3.5-9B: newly listed at $0.17 in / $0.25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/Qwen/Qwen3.5-9B?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/Qwen/Qwen3.5-9B/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;Qwen/Qwen3.5-9B: newly listed at $0.17 in / $0.25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>MiniMaxAI/MiniMax-M3.1-Flash: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/together/MiniMaxAI/MiniMax-M3.1-Flash?channel=feed-together&amp;utm_source=feed-together&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/together/MiniMaxAI/MiniMax-M3.1-Flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="together"/>
+<content type="html">&lt;p&gt;MiniMaxAI/MiniMax-M3.1-Flash: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: together. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-together&amp;amp;utm_source=feed-together&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

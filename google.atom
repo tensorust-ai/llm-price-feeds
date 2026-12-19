@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: google</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for google. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/google.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/google.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>gemini-4-neon: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-neon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/090f16c3f95b/google/gemini-4-neon/added</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-neon: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-16 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon: input price raised from $2 to $4 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-carbon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-carbon/input</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-carbon: input price raised from $2 to $4 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon: output price raised from $10 to $20 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-carbon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-carbon/output</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-carbon: output price raised from $10 to $20 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon: cached input price raised from $0.1 to $0.2 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-carbon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-carbon/cache_read</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-carbon: cached input price raised from $0.1 to $0.2 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon: batch input price raised from $1 to $2 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-carbon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-carbon/batch_input</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-carbon: batch input price raised from $1 to $2 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon: batch output price raised from $5 to $10 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-carbon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-carbon/batch_output</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-carbon: batch output price raised from $5 to $10 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-argon: input price raised from $2 to $4 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-argon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-argon/input</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-argon: input price raised from $2 to $4 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-argon: output price raised from $10 to $20 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-argon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-argon/output</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-argon: output price raised from $10 to $20 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-argon: cached input price raised from $0.1 to $0.2 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-argon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-argon/cache_read</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-argon: cached input price raised from $0.1 to $0.2 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-argon: batch input price raised from $1 to $2 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-argon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-argon/batch_input</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-argon: batch input price raised from $1 to $2 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-argon: batch output price raised from $5 to $10 per 1M tokens (+100%)</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-argon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/891f4a582673/google/gemini-4-argon/batch_output</id>
+<updated>2026-12-07T09:15:41-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-argon: batch output price raised from $5 to $10 per 1M tokens (+100%).&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-hydrogen: newly listed at $1.5 in / $7.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-hydrogen?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/google/gemini-4-hydrogen/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-hydrogen: newly listed at $1.5 in / $7.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/google/gemini-4-carbon?channel=feed-google&amp;utm_source=feed-google&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/google/gemini-4-carbon/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="google"/>
+<content type="html">&lt;p&gt;gemini-4-carbon: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: google. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-google&amp;amp;utm_source=feed-google&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>
