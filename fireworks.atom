@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: fireworks</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for fireworks. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/fireworks.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/fireworks.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>accounts/fireworks/models/ultramarine-1-flash-us: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/ultramarine-1-flash-us?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/ultramarine-1-flash-us/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/ultramarine-1-flash-us: newly listed at $0.15 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/qwen3p8-max: newly listed at $2 in / $6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/qwen3p8-max?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/qwen3p8-max/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/qwen3p8-max: newly listed at $2 in / $6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b: newly listed at $0.05 in / $0.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b: newly listed at $0.05 in / $0.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/nemotron-3-ultra-nvfp4: newly listed at $0.6 in / $2.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/nemotron-3-ultra-nvfp4?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/nemotron-3-ultra-nvfp4/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/nemotron-3-ultra-nvfp4: newly listed at $0.6 in / $2.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/muse-spark-open: newly listed at $1.25 in / $4.25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/muse-spark-open?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/muse-spark-open/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/muse-spark-open: newly listed at $1.25 in / $4.25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/minimax-m3: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/minimax-m3?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/minimax-m3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/minimax-m3: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/kimi-k3p1-pro: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/kimi-k3p1-pro?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/kimi-k3p1-pro/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/kimi-k3p1-pro: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/kimi-k3: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/kimi-k3?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/kimi-k3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/kimi-k3: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/gpt-oss-120b: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/gpt-oss-120b?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/gpt-oss-120b/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/gpt-oss-120b: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/glm-5p3-flash: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/glm-5p3-flash?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/glm-5p3-flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/glm-5p3-flash: newly listed at $0.15 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/glm-5p3: newly listed at $1.4 in / $4.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/glm-5p3?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/glm-5p3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/glm-5p3: newly listed at $1.4 in / $4.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/ember-1: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/ember-1?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/ember-1/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/ember-1: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/deepseek-v4p1-flash-1017: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/deepseek-v4p1-flash-1017?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/deepseek-v4p1-flash-1017/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/deepseek-v4p1-flash-1017: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>accounts/fireworks/models/deepseek-v4p1-flash: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/fireworks/accounts/fireworks/models/deepseek-v4p1-flash?channel=feed-fireworks&amp;utm_source=feed-fireworks&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/fireworks/accounts/fireworks/models/deepseek-v4p1-flash/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="fireworks"/>
+<content type="html">&lt;p&gt;accounts/fireworks/models/deepseek-v4p1-flash: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: fireworks. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-fireworks&amp;amp;utm_source=feed-fireworks&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

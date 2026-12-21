@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: anthropic</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for anthropic. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/anthropic.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/anthropic.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>claude-fable-5-2: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/anthropic/claude-fable-5-2?channel=feed-anthropic&amp;utm_source=feed-anthropic&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/b2c10e26fda7/anthropic/claude-fable-5-2/added</id>
+<updated>2026-11-15T13:26:53-05:00</updated>
+<category term="anthropic"/>
+<content type="html">&lt;p&gt;claude-fable-5-2: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: anthropic. Recorded 2026-11-15 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-anthropic&amp;amp;utm_source=feed-anthropic&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: xai</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for xai. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/xai.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/xai.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>grok-build-0.1: newly listed at $1 in / $2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-build-0.1?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-build-0.1/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-build-0.1: newly listed at $1 in / $2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.7: newly listed at $2 in / $6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.7?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.7/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.7: newly listed at $2 in / $6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.6: newly listed at $2 in / $6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.6?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.6/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.6: newly listed at $2 in / $6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.5: newly listed at $2 in / $6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.5?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.5/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.5: newly listed at $2 in / $6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.3: newly listed at $1.25 in / $2.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.3?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.3/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.3: newly listed at $1.25 in / $2.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.20-multi-agent-0309: newly listed at $1.25 in / $2.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.20-multi-agent-0309?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.20-multi-agent-0309/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.20-multi-agent-0309: newly listed at $1.25 in / $2.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.20-0309-reasoning: newly listed at $1.25 in / $2.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.20-0309-reasoning?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.20-0309-reasoning/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.20-0309-reasoning: newly listed at $1.25 in / $2.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>grok-4.20-0309-non-reasoning: newly listed at $1.25 in / $2.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/xai/grok-4.20-0309-non-reasoning?channel=feed-xai&amp;utm_source=feed-xai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/98c3210dbb03/xai/grok-4.20-0309-non-reasoning/added</id>
+<updated>2026-11-14T23:22:46-05:00</updated>
+<category term="xai"/>
+<content type="html">&lt;p&gt;grok-4.20-0309-non-reasoning: newly listed at $1.25 in / $2.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: xai. Recorded 2026-11-14 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-xai&amp;amp;utm_source=feed-xai&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

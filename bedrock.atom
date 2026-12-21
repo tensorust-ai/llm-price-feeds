@@ -1,0 +1,794 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: bedrock</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for bedrock. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/bedrock.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/bedrock.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>amazon.ergo-1.0: newly listed at $1.1 in / $3.3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/amazon.ergo-1.0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/684fb4922738/bedrock/amazon.ergo-1.0/added</id>
+<updated>2026-12-07T09:22:06-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;amazon.ergo-1.0: newly listed at $1.1 in / $3.3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-12-07 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-sonnet-5-5: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-sonnet-5-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-sonnet-5-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-sonnet-5-5: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-sonnet-5: newly listed at $2 in / $10 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-sonnet-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-sonnet-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-sonnet-5: newly listed at $2 in / $10 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-sonnet-4-6: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-sonnet-4-6?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-sonnet-4-6/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-sonnet-4-6: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-sonnet-4-5-20250929-v1:0: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-sonnet-4-5-20250929-v1:0: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-sonnet-4-20250514-v1:0: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-sonnet-4-20250514-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-sonnet-4-20250514-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-sonnet-4-20250514-v1:0: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-opus-5-5: newly listed at $4 in / $20 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-opus-5-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-opus-5-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-opus-5-5: newly listed at $4 in / $20 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-opus-5: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-opus-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-opus-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-opus-5: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-opus-4-8: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-opus-4-8?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-opus-4-8/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-opus-4-8: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-opus-4-7: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-opus-4-7?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-opus-4-7/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-opus-4-7: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-opus-4-6-v1: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-opus-4-6-v1?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-opus-4-6-v1/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-opus-4-6-v1: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-opus-4-5-20251101-v1:0: newly listed at $5 in / $25 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-opus-4-5-20251101-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-opus-4-5-20251101-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-opus-4-5-20251101-v1:0: newly listed at $5 in / $25 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-haiku-5-5: newly listed at $0.1 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-haiku-5-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-haiku-5-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-haiku-5-5: newly listed at $0.1 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-haiku-4-5-20251001-v1:0: newly listed at $1 in / $5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-haiku-4-5-20251001-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-haiku-4-5-20251001-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-haiku-4-5-20251001-v1:0: newly listed at $1 in / $5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-fable-5-2: newly listed at $8 in / $40 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-fable-5-2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-fable-5-2/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-fable-5-2: newly listed at $8 in / $40 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-fable-5-1: newly listed at $10 in / $50 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-fable-5-1?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-fable-5-1/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-fable-5-1: newly listed at $10 in / $50 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>global.anthropic.claude-fable-5: newly listed at $10 in / $50 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/global.anthropic.claude-fable-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/global.anthropic.claude-fable-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;global.anthropic.claude-fable-5: newly listed at $10 in / $50 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-sonnet-5-5: newly listed at $2.2 in / $11 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-sonnet-5-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-sonnet-5-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-sonnet-5-5: newly listed at $2.2 in / $11 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-sonnet-5: newly listed at $2.2 in / $11 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-sonnet-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-sonnet-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-sonnet-5: newly listed at $2.2 in / $11 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-sonnet-4-6: newly listed at $3.3 in / $16.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-sonnet-4-6?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-sonnet-4-6/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-sonnet-4-6: newly listed at $3.3 in / $16.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-sonnet-4-5-20250929-v1:0: newly listed at $3.3 in / $16.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-sonnet-4-5-20250929-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-sonnet-4-5-20250929-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-sonnet-4-5-20250929-v1:0: newly listed at $3.3 in / $16.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-sonnet-4-20250514-v1:0: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-sonnet-4-20250514-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-sonnet-4-20250514-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-sonnet-4-20250514-v1:0: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-5-5: newly listed at $4.4 in / $22 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-5-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-5-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-5-5: newly listed at $4.4 in / $22 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-5: newly listed at $5.5 in / $27.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-5: newly listed at $5.5 in / $27.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-4-8: newly listed at $5.5 in / $27.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-4-8?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-4-8/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-4-8: newly listed at $5.5 in / $27.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-4-7: newly listed at $5.5 in / $27.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-4-7?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-4-7/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-4-7: newly listed at $5.5 in / $27.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-4-6-v1: newly listed at $5.5 in / $27.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-4-6-v1?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-4-6-v1/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-4-6-v1: newly listed at $5.5 in / $27.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-4-5-20251101-v1:0: newly listed at $5.5 in / $27.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-4-5-20251101-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-4-5-20251101-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-4-5-20251101-v1:0: newly listed at $5.5 in / $27.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-opus-4-1-20250805-v1:0: newly listed at $15 in / $75 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-opus-4-1-20250805-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-opus-4-1-20250805-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-opus-4-1-20250805-v1:0: newly listed at $15 in / $75 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-haiku-5-5: newly listed at $0.11 in / $0.55 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-haiku-5-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-haiku-5-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-haiku-5-5: newly listed at $0.11 in / $0.55 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-haiku-4-5-20251001-v1:0: newly listed at $1.1 in / $5.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-haiku-4-5-20251001-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-haiku-4-5-20251001-v1:0/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-haiku-4-5-20251001-v1:0: newly listed at $1.1 in / $5.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-fable-5-2: newly listed at $8.8 in / $44 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-fable-5-2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-fable-5-2/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-fable-5-2: newly listed at $8.8 in / $44 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-fable-5-1: newly listed at $11 in / $55 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-fable-5-1?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-fable-5-1/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-fable-5-1: newly listed at $11 in / $55 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>anthropic.claude-fable-5: newly listed at $11 in / $55 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/anthropic.claude-fable-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/1ff6c5c690cd/bedrock/anthropic.claude-fable-5/added</id>
+<updated>2026-11-18T11:20:51-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;anthropic.claude-fable-5: newly listed at $11 in / $55 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-18 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>zai.glm-5: newly listed at $1 in / $3.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/zai.glm-5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/zai.glm-5/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;zai.glm-5: newly listed at $1 in / $3.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>zai.glm-4.7-flash: newly listed at $0.07 in / $0.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/zai.glm-4.7-flash?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/zai.glm-4.7-flash/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;zai.glm-4.7-flash: newly listed at $0.07 in / $0.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>zai.glm-4.7: newly listed at $0.6 in / $2.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/zai.glm-4.7?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/zai.glm-4.7/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;zai.glm-4.7: newly listed at $0.6 in / $2.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>xai.grok-4.7: newly listed at $2.2 in / $6.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/xai.grok-4.7?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/xai.grok-4.7/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;xai.grok-4.7: newly listed at $2.2 in / $6.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>xai.grok-4.6: newly listed at $2.2 in / $6.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/xai.grok-4.6?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/xai.grok-4.6/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;xai.grok-4.6: newly listed at $2.2 in / $6.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>writer.palmyra-vision-7b: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/writer.palmyra-vision-7b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/writer.palmyra-vision-7b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;writer.palmyra-vision-7b: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-vl-235b-a22b: newly listed at $0.53 in / $2.66 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-vl-235b-a22b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-vl-235b-a22b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-vl-235b-a22b: newly listed at $0.53 in / $2.66 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-next-80b-a3b: newly listed at $0.14 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-next-80b-a3b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-next-80b-a3b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-next-80b-a3b: newly listed at $0.14 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-coder-next: newly listed at $0.5 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-coder-next?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-coder-next/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-coder-next: newly listed at $0.5 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-coder-480b-a35b-v1:0: newly listed at $0.45 in / $1.8 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-coder-480b-a35b-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-coder-480b-a35b-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-coder-480b-a35b-v1:0: newly listed at $0.45 in / $1.8 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-coder-30b-a3b-v1:0: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-coder-30b-a3b-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-coder-30b-a3b-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-coder-30b-a3b-v1:0: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-32b-v1:0: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-32b-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-32b-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-32b-v1:0: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>qwen.qwen3-235b-a22b-2507-v1:0: newly listed at $0.22 in / $0.88 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/qwen.qwen3-235b-a22b-2507-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/qwen.qwen3-235b-a22b-2507-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;qwen.qwen3-235b-a22b-2507-v1:0: newly listed at $0.22 in / $0.88 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai.gpt-oss-safeguard-20b: newly listed at $0.07 in / $0.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/openai.gpt-oss-safeguard-20b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/openai.gpt-oss-safeguard-20b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;openai.gpt-oss-safeguard-20b: newly listed at $0.07 in / $0.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai.gpt-oss-safeguard-120b: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/openai.gpt-oss-safeguard-120b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/openai.gpt-oss-safeguard-120b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;openai.gpt-oss-safeguard-120b: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai.gpt-oss-20b-1:0: newly listed at $0.07 in / $0.3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/openai.gpt-oss-20b-1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/openai.gpt-oss-20b-1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;openai.gpt-oss-20b-1:0: newly listed at $0.07 in / $0.3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai.gpt-oss-120b-1:0: newly listed at $0.15 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/openai.gpt-oss-120b-1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/openai.gpt-oss-120b-1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;openai.gpt-oss-120b-1:0: newly listed at $0.15 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>nvidia.nemotron-super-3-120b: newly listed at $0.15 in / $0.65 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/nvidia.nemotron-super-3-120b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/nvidia.nemotron-super-3-120b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;nvidia.nemotron-super-3-120b: newly listed at $0.15 in / $0.65 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>nvidia.nemotron-nano-9b-v2: newly listed at $0.06 in / $0.23 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/nvidia.nemotron-nano-9b-v2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/nvidia.nemotron-nano-9b-v2/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;nvidia.nemotron-nano-9b-v2: newly listed at $0.06 in / $0.23 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>nvidia.nemotron-nano-3-30b: newly listed at $0.06 in / $0.24 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/nvidia.nemotron-nano-3-30b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/nvidia.nemotron-nano-3-30b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;nvidia.nemotron-nano-3-30b: newly listed at $0.06 in / $0.24 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>nvidia.nemotron-nano-12b-v2: newly listed at $0.2 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/nvidia.nemotron-nano-12b-v2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/nvidia.nemotron-nano-12b-v2/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;nvidia.nemotron-nano-12b-v2: newly listed at $0.2 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>moonshotai.kimi-k3: newly listed at $3.3 in / $16.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/moonshotai.kimi-k3?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/moonshotai.kimi-k3/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;moonshotai.kimi-k3: newly listed at $3.3 in / $16.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>moonshotai.kimi-k2.5: newly listed at $0.6 in / $3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/moonshotai.kimi-k2.5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/moonshotai.kimi-k2.5/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;moonshotai.kimi-k2.5: newly listed at $0.6 in / $3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>moonshot.kimi-k2-thinking: newly listed at $0.6 in / $2.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/moonshot.kimi-k2-thinking?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/moonshot.kimi-k2-thinking/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;moonshot.kimi-k2-thinking: newly listed at $0.6 in / $2.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.voxtral-small-24b-2507: newly listed at $0.1 in / $0.3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.voxtral-small-24b-2507?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.voxtral-small-24b-2507/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.voxtral-small-24b-2507: newly listed at $0.1 in / $0.3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.voxtral-mini-3b-2507: newly listed at $0.04 in / $0.04 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.voxtral-mini-3b-2507?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.voxtral-mini-3b-2507/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.voxtral-mini-3b-2507: newly listed at $0.04 in / $0.04 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.pixtral-large-2502-v1:0: newly listed at $2 in / $6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.pixtral-large-2502-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.pixtral-large-2502-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.pixtral-large-2502-v1:0: newly listed at $2 in / $6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.mixtral-8x7b-instruct-v0:1: newly listed at $0.45 in / $0.7 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.mixtral-8x7b-instruct-v0:1?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.mixtral-8x7b-instruct-v0:1/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.mixtral-8x7b-instruct-v0:1: newly listed at $0.45 in / $0.7 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.mistral-small-2402-v1:0: newly listed at $1 in / $3 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.mistral-small-2402-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.mistral-small-2402-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.mistral-small-2402-v1:0: newly listed at $1 in / $3 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.mistral-large-3-675b-instruct: newly listed at $0.5 in / $1.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.mistral-large-3-675b-instruct?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.mistral-large-3-675b-instruct/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.mistral-large-3-675b-instruct: newly listed at $0.5 in / $1.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.mistral-large-2402-v1:0: newly listed at $4 in / $12 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.mistral-large-2402-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.mistral-large-2402-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.mistral-large-2402-v1:0: newly listed at $4 in / $12 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.mistral-7b-instruct-v0:2: newly listed at $0.15 in / $0.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.mistral-7b-instruct-v0:2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.mistral-7b-instruct-v0:2/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.mistral-7b-instruct-v0:2: newly listed at $0.15 in / $0.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.ministral-3-8b-instruct: newly listed at $0.15 in / $0.15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.ministral-3-8b-instruct?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.ministral-3-8b-instruct/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.ministral-3-8b-instruct: newly listed at $0.15 in / $0.15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.ministral-3-3b-instruct: newly listed at $0.1 in / $0.1 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.ministral-3-3b-instruct?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.ministral-3-3b-instruct/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.ministral-3-3b-instruct: newly listed at $0.1 in / $0.1 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.ministral-3-14b-instruct: newly listed at $0.2 in / $0.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.ministral-3-14b-instruct?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.ministral-3-14b-instruct/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.ministral-3-14b-instruct: newly listed at $0.2 in / $0.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.magistral-small-2509: newly listed at $0.5 in / $1.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.magistral-small-2509?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.magistral-small-2509/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.magistral-small-2509: newly listed at $0.5 in / $1.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral.devstral-2-123b: newly listed at $0.4 in / $2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/mistral.devstral-2-123b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/mistral.devstral-2-123b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;mistral.devstral-2-123b: newly listed at $0.4 in / $2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>minimax.minimax-m2.5: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/minimax.minimax-m2.5?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/minimax.minimax-m2.5/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;minimax.minimax-m2.5: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>minimax.minimax-m2.1: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/minimax.minimax-m2.1?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/minimax.minimax-m2.1/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;minimax.minimax-m2.1: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>minimax.minimax-m2: newly listed at $0.3 in / $1.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/minimax.minimax-m2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/minimax.minimax-m2/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;minimax.minimax-m2: newly listed at $0.3 in / $1.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama4-scout-17b-instruct-v1:0: newly listed at $0.17 in / $0.66 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama4-scout-17b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama4-scout-17b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama4-scout-17b-instruct-v1:0: newly listed at $0.17 in / $0.66 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama4-maverick-17b-instruct-v1:0: newly listed at $0.24 in / $0.97 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama4-maverick-17b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama4-maverick-17b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama4-maverick-17b-instruct-v1:0: newly listed at $0.24 in / $0.97 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-8b-instruct-v1:0: newly listed at $0.3 in / $0.6 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-8b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-8b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-8b-instruct-v1:0: newly listed at $0.3 in / $0.6 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-70b-instruct-v1:0: newly listed at $2.65 in / $3.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-70b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-70b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-70b-instruct-v1:0: newly listed at $2.65 in / $3.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-3-70b-instruct-v1:0: newly listed at $0.72 in / $0.72 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-3-70b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-3-70b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-3-70b-instruct-v1:0: newly listed at $0.72 in / $0.72 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-2-90b-instruct-v1:0: newly listed at $0.72 in / $0.72 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-2-90b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-2-90b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-2-90b-instruct-v1:0: newly listed at $0.72 in / $0.72 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-2-3b-instruct-v1:0: newly listed at $0.15 in / $0.15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-2-3b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-2-3b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-2-3b-instruct-v1:0: newly listed at $0.15 in / $0.15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-2-1b-instruct-v1:0: newly listed at $0.1 in / $0.1 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-2-1b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-2-1b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-2-1b-instruct-v1:0: newly listed at $0.1 in / $0.1 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-2-11b-instruct-v1:0: newly listed at $0.16 in / $0.16 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-2-11b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-2-11b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-2-11b-instruct-v1:0: newly listed at $0.16 in / $0.16 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-1-8b-instruct-v1:0: newly listed at $0.22 in / $0.22 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-1-8b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-1-8b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-1-8b-instruct-v1:0: newly listed at $0.22 in / $0.22 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>meta.llama3-1-70b-instruct-v1:0: newly listed at $0.72 in / $0.72 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/meta.llama3-1-70b-instruct-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/meta.llama3-1-70b-instruct-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;meta.llama3-1-70b-instruct-v1:0: newly listed at $0.72 in / $0.72 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>google.gemma-4-e2b: newly listed at $0.04 in / $0.08 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/google.gemma-4-e2b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/google.gemma-4-e2b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;google.gemma-4-e2b: newly listed at $0.04 in / $0.08 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>google.gemma-4-31b: newly listed at $0.14 in / $0.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/google.gemma-4-31b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/google.gemma-4-31b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;google.gemma-4-31b: newly listed at $0.14 in / $0.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>google.gemma-4-26b-a4b: newly listed at $0.13 in / $0.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/google.gemma-4-26b-a4b?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/google.gemma-4-26b-a4b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;google.gemma-4-26b-a4b: newly listed at $0.13 in / $0.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>google.gemma-3-4b-it: newly listed at $0.04 in / $0.08 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/google.gemma-3-4b-it?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/google.gemma-3-4b-it/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;google.gemma-3-4b-it: newly listed at $0.04 in / $0.08 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>google.gemma-3-27b-it: newly listed at $0.23 in / $0.38 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/google.gemma-3-27b-it?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/google.gemma-3-27b-it/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;google.gemma-3-27b-it: newly listed at $0.23 in / $0.38 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>google.gemma-3-12b-it: newly listed at $0.09 in / $0.29 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/google.gemma-3-12b-it?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/google.gemma-3-12b-it/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;google.gemma-3-12b-it: newly listed at $0.09 in / $0.29 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek.v3.2: newly listed at $0.62 in / $1.85 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/deepseek.v3.2?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/deepseek.v3.2/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;deepseek.v3.2: newly listed at $0.62 in / $1.85 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek.v3-v1:0: newly listed at $0.58 in / $1.68 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/deepseek.v3-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/deepseek.v3-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;deepseek.v3-v1:0: newly listed at $0.58 in / $1.68 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>deepseek.r1-v1:0: newly listed at $1.35 in / $5.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/deepseek.r1-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/deepseek.r1-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;deepseek.r1-v1:0: newly listed at $1.35 in / $5.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>amazon.nova-pro-v1:0: newly listed at $0.8 in / $3.2 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/amazon.nova-pro-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/amazon.nova-pro-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;amazon.nova-pro-v1:0: newly listed at $0.8 in / $3.2 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>amazon.nova-micro-v1:0: newly listed at $0.035 in / $0.14 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/amazon.nova-micro-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/amazon.nova-micro-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;amazon.nova-micro-v1:0: newly listed at $0.035 in / $0.14 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>amazon.nova-lite-v1:0: newly listed at $0.06 in / $0.24 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/amazon.nova-lite-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/amazon.nova-lite-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;amazon.nova-lite-v1:0: newly listed at $0.06 in / $0.24 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>amazon.nova-2-lite-v1:0: newly listed at $0.33 in / $2.75 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/bedrock/amazon.nova-2-lite-v1:0?channel=feed-bedrock&amp;utm_source=feed-bedrock&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/bedrock/amazon.nova-2-lite-v1:0/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="bedrock"/>
+<content type="html">&lt;p&gt;amazon.nova-2-lite-v1:0: newly listed at $0.33 in / $2.75 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: bedrock. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-bedrock&amp;amp;utm_source=feed-bedrock&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: perplexity</title>
+<subtitle>Every price change, new model and removal in the public llm-prices table for perplexity. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/perplexity.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/perplexity.atom</id>
+<updated>2026-12-16T12:49:01-05:00</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>perplexity/sonar: newly listed at $0.25 in / $2.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/perplexity/perplexity/sonar?channel=feed-perplexity&amp;utm_source=feed-perplexity&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/perplexity/perplexity/sonar/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="perplexity"/>
+<content type="html">&lt;p&gt;perplexity/sonar: newly listed at $0.25 in / $2.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: perplexity. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-perplexity&amp;amp;utm_source=feed-perplexity&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>perplexity/nemotron-3.5-super-120b-a12b: newly listed at $0.2 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/perplexity/perplexity/nemotron-3.5-super-120b-a12b?channel=feed-perplexity&amp;utm_source=feed-perplexity&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/perplexity/perplexity/nemotron-3.5-super-120b-a12b/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="perplexity"/>
+<content type="html">&lt;p&gt;perplexity/nemotron-3.5-super-120b-a12b: newly listed at $0.2 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: perplexity. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-perplexity&amp;amp;utm_source=feed-perplexity&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>perplexity/kimi-k3: newly listed at $3 in / $15 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/perplexity/perplexity/kimi-k3?channel=feed-perplexity&amp;utm_source=feed-perplexity&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/perplexity/perplexity/kimi-k3/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="perplexity"/>
+<content type="html">&lt;p&gt;perplexity/kimi-k3: newly listed at $3 in / $15 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: perplexity. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-perplexity&amp;amp;utm_source=feed-perplexity&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>perplexity/glm-5.3-flash: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/perplexity/perplexity/glm-5.3-flash?channel=feed-perplexity&amp;utm_source=feed-perplexity&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/perplexity/perplexity/glm-5.3-flash/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="perplexity"/>
+<content type="html">&lt;p&gt;perplexity/glm-5.3-flash: newly listed at $0.15 in / $0.5 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: perplexity. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-perplexity&amp;amp;utm_source=feed-perplexity&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>perplexity/glm-5.3: newly listed at $1.4 in / $4.4 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/perplexity/perplexity/glm-5.3?channel=feed-perplexity&amp;utm_source=feed-perplexity&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/perplexity/perplexity/glm-5.3/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="perplexity"/>
+<content type="html">&lt;p&gt;perplexity/glm-5.3: newly listed at $1.4 in / $4.4 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: perplexity. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-perplexity&amp;amp;utm_source=feed-perplexity&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>perplexity/deepseek-v4-pro-0813: newly listed at $1.32 in / $3.96 out per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/perplexity/perplexity/deepseek-v4-pro-0813?channel=feed-perplexity&amp;utm_source=feed-perplexity&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/bf9db4fa9a64/perplexity/perplexity/deepseek-v4-pro-0813/added</id>
+<updated>2026-11-17T10:01:00-05:00</updated>
+<category term="perplexity"/>
+<content type="html">&lt;p&gt;perplexity/deepseek-v4-pro-0813: newly listed at $1.32 in / $3.96 out per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider: perplexity. Recorded 2026-11-17 in the public price table.&lt;/p&gt;&lt;p&gt;The public table refreshes when providers publish. &lt;a href="https://prices.tensorust.com/?channel=feed-perplexity&amp;amp;utm_source=feed-perplexity&amp;amp;utm_medium=rss"&gt;llm-prices Pro&lt;/a&gt; checks every price hourly and sends a signed webhook the moment a model you use changes price, with full history and your real bill recomputed.&lt;/p&gt;</content>
+</entry>
+</feed>
