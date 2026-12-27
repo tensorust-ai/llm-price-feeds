@@ -7,16 +7,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { repository: Mattbusel/llm-prices, path: llm-prices, fetch-depth: 0 }
-      - run: python3 build_feeds.py llm-prices out
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: { persist-credentials: false }
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with: { ref: data, path: out }
+      - run: python3 mirror_public.py out
       - name: publish to the data branch
         run: |
           cd out
-          git init -q -b data
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -qm "feeds $(date -u +%FT%TZ)"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
+          git add -- changes.json manifest.json *.atom
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "Mirror verified public catalog feeds"
+          git push origin HEAD:data
