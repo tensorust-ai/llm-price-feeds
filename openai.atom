@@ -1,12 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>LLM API price changes: openai</title>
-<subtitle>Every price change, new model and removal in the public llm-prices table for openai. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<subtitle>Changes between public catalog snapshots. Dates indicate observations. Get hourly pricing and webhook alerts with LLM Prices Pro.</subtitle>
 <link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/openai.atom"/>
 <link href="https://tools.tensorust.com/llm-price-changes"/>
 <id>https://tools.tensorust.com/feeds/llm-prices/openai.atom</id>
-<updated>2026-12-16T12:49:01-05:00</updated>
+<updated>2026-12-26T21:40:32Z</updated>
 <author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>gpt-6.2-cyber · listed at $40 input and $200 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.2-cyber?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/491274efb903a40e869f21b657a91474e9bce1156c18642c5da44e431c77f4c8</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.2-cyber · listed at $40 input and $200 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider openai. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gpt-6.3-astra-law · listed at $8 input and $40 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/openai/gpt-6.3-astra-law?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/9794b6d6220680194b9d7c929d56f1946199949f7823dff02df3ad680d72a5db</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="openai"/>
+<content type="html">&lt;p&gt;gpt-6.3-astra-law · listed at $8 input and $40 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider openai. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-openai&amp;amp;utm_source=feed-openai&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>gpt-6.3-astra-healthcare: newly listed at $8 in / $40 out per 1M tokens</title>
 <link href="https://prices.tensorust.com/models/openai/gpt-6.3-astra-healthcare?channel=feed-openai&amp;utm_source=feed-openai&amp;utm_medium=rss"/>

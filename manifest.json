@@ -1,11 +1,11 @@
 {
  "name": "llm-price-feeds",
- "generated_utc": "2026-12-21T12:01:05Z",
- "updated": "2026-12-16T12:49:01-05:00",
+ "generated_utc": "2026-12-27T10:43:01Z",
+ "updated": "2026-12-26T21:40:32Z",
  "refresh_interval_minutes": 360,
- "stale_after_utc": "2026-12-22T00:01:05Z",
- "events": 973,
- "providers": 13,
+ "stale_after_utc": "2026-12-27T22:43:01Z",
+ "events": 1132,
+ "providers": 14,
  "files": [
   "changes.json",
   "all.atom",
@@ -21,6 +21,8 @@
   "openrouter.atom",
   "perplexity.atom",
   "together.atom",
+  "vertex.atom",
   "xai.atom"
- ]
+ ],
+ "source": "https://tools.tensorust.com/feeds/llm-prices/"
 }

@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>LLM API price changes: vertex</title>
+<subtitle>Changes between public catalog snapshots. Dates indicate observations. Get hourly pricing and webhook alerts with LLM Prices Pro.</subtitle>
+<link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/vertex.atom"/>
+<link href="https://tools.tensorust.com/llm-price-changes"/>
+<id>https://tools.tensorust.com/feeds/llm-prices/vertex.atom</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>claude-fable-5 · listed at $10 input and $50 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-fable-5?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/cea9fe2f9d561256e3e4cf18d9e663b1c4df44a0d04b8b1f0bcefd3e355093c0</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-fable-5 · listed at $10 input and $50 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-fable-5-1 · listed at $10 input and $50 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-fable-5-1?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/7e82d0e6446272d86f057877a7fe334e083083f3830937429319e8474409f917</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-fable-5-1 · listed at $10 input and $50 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-fable-5-2 · listed at $8 input and $40 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-fable-5-2?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/26d272b09b2c87c3c9b378345940212059a8cc4d12d07024b3615e9421b91cda</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-fable-5-2 · listed at $8 input and $40 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-haiku-4-5 · listed at $1 input and $5 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-haiku-4-5?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/155ab50ab45fbdbe372905d823036c9705b1b263aa44a724a0725be39d66ea8e</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-haiku-4-5 · listed at $1 input and $5 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-opus-4-6 · listed at $5 input and $25 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-opus-4-6?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/55a745a373f03c30a09c4e66f574b03fc9e1dc06d7ef08f179ef987a6b7c9f77</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-opus-4-6 · listed at $5 input and $25 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-opus-4-7 · listed at $5 input and $25 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-opus-4-7?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/b14613e7cc3e8bbefc034df92fa02cf7a53be1db6b97869cb6bdcded34bf9788</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-opus-4-7 · listed at $5 input and $25 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-opus-4-8 · listed at $5 input and $25 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-opus-4-8?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/3871b15feefb0d49823557521709a6909cbc12459f437557023c8043f4dd0771</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-opus-4-8 · listed at $5 input and $25 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-opus-5 · listed at $5 input and $25 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-opus-5?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/eb28180119de0398152eadb0dd6673a43f75242d2fd520d8d9525c924edbe520</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-opus-5 · listed at $5 input and $25 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-opus-5-5 · listed at $4 input and $20 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-opus-5-5?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/e258a9fedafa0a4e53ab49119dd280cf6b2ca4449e5fb761bcab014aba750595</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-opus-5-5 · listed at $4 input and $20 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-opus-5-6 · listed at $4 input and $20 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-opus-5-6?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/b0c5a7ac9adcc39765169150c1ea2671c3d867338aade8d01ea1a84d9034ec0b</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-opus-5-6 · listed at $4 input and $20 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-sonnet-4-6 · listed at $3 input and $15 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-sonnet-4-6?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/e9ed158f74da5215f0d89b5813dd288535e741a730e91d1ab402d0a0ce6e5fe6</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-sonnet-4-6 · listed at $3 input and $15 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-sonnet-5 · listed at $2 input and $10 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-sonnet-5?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/90e238547a61a63e1fbdf33ead28e4948855046e2aa5367b95193defbbe40523</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-sonnet-5 · listed at $2 input and $10 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-sonnet-5-5 · listed at $2 input and $10 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-sonnet-5-5?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/5efbef41e9dd7ab5cb39ebc25589417ea57d6939bad5d08e650a6ea834bf0718</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-sonnet-5-5 · listed at $2 input and $10 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>claude-sonnet-5-6 · listed at $2 input and $10 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/claude-sonnet-5-6?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/8d03afa5095d0e9a4938dd478818ee7d9b33e7b8e9669f43c312d0ca647e66b0</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;claude-sonnet-5-6 · listed at $2 input and $10 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>codestral-2 · listed at $0.3 input and $0.9 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/codestral-2?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/edc26b7273ece87fb4ccd96229601d734481d502d7e355de4b46db7c5c7941f1</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;codestral-2 · listed at $0.3 input and $0.9 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-3.1-flash-lite · listed at $0.25 input and $1.5 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-3.1-flash-lite?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/695d80ba06192973d65a5d654e3972684f254cf3213c969ef720a6f80b1c9fc7</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-3.1-flash-lite · listed at $0.25 input and $1.5 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-3.1-pro-preview · listed at $2 input and $12 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-3.1-pro-preview?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/c0a9c21dea25fcbca1ae9697407e6f311c3a1751b944c804d1bcbc7898c04b48</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-3.1-pro-preview · listed at $2 input and $12 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-3.5-flash · listed at $1.5 input and $9 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-3.5-flash?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/1f9d788c210f588d134f3e92562a2e9cc80b89bee58707904b00505382d86ddb</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-3.5-flash · listed at $1.5 input and $9 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-3.5-flash-lite · listed at $0.3 input and $2.5 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-3.5-flash-lite?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/2da811a4ea52f47c86a0dafd13b362dc998b04531de8698cf811d940045afc52</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-3.5-flash-lite · listed at $0.3 input and $2.5 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-3.8-flash · listed at $0.75 input and $3.75 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-3.8-flash?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/c96c12915f82d38abdaa4d459f5185a7167f59425676ea1632b8353f6009a665</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-3.8-flash · listed at $0.75 input and $3.75 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-3.8-flash-cyber · listed at $1.5 input and $7.5 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-3.8-flash-cyber?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/ffc6b73a9c4351235c81c970b622e9f5d9a7dee4d186f744a952e283b3bbc7f4</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-3.8-flash-cyber · listed at $1.5 input and $7.5 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-argon · listed at $4 input and $20 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-4-argon?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/86049bb9c8e841e67e7132f844a35405aac4e40a963e4417cc6713782eff4ef6</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-4-argon · listed at $4 input and $20 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-carbon · listed at $4 input and $20 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-4-carbon?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/c2b169af3a4dd76d58ce9b08cb0858e9bf45eec12886abc29b047354a702db14</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-4-carbon · listed at $4 input and $20 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-hydrogen · listed at $1.5 input and $7.5 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-4-hydrogen?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/67f1d2b2808c25dc03c0d08db1b584b997534d11cffe1b492f7d11c810e3bcb0</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-4-hydrogen · listed at $1.5 input and $7.5 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-neon · listed at $3 input and $15 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-4-neon?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/3d06ca46da3ce793b5d7919a332a4f3ff6e10345272d7fe57e3f34122706f134</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-4-neon · listed at $3 input and $15 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-4-neon-cyber-permissive · listed at $3 input and $15 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-4-neon-cyber-permissive?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/2f490ae8119fde61ad0091151f7fd1efda59e76088dbac0497aa03ba67c1b4cf</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-4-neon-cyber-permissive · listed at $3 input and $15 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>gemini-helium · listed at $1.5 input and $7.5 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/gemini-helium?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/5dd2979119d6062316e0e81eb98ebfd66a8c2bd75a64ec10f981d56d26d31676</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;gemini-helium · listed at $1.5 input and $7.5 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral-medium-3 · listed at $0.4 input and $2 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/mistral-medium-3?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/3b71ef0d65fa13064aa4c42645d475f62b81152a398f68eb716c9501fd046cc0</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;mistral-medium-3 · listed at $0.4 input and $2 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>mistral-small-2503 · listed at $0.1 input and $0.3 output per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/vertex/mistral-small-2503?channel=feed-vertex&amp;utm_source=feed-vertex&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/a7d5f206abaf851f5ef9fdc08e18917fd598e80a5cc498ee331b864185fb37a3</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="vertex"/>
+<content type="html">&lt;p&gt;mistral-small-2503 · listed at $0.1 input and $0.3 output per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider vertex. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-vertex&amp;amp;utm_source=feed-vertex&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+</feed>

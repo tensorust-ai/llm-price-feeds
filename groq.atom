@@ -1,12 +1,116 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>LLM API price changes: groq</title>
-<subtitle>Every price change, new model and removal in the public llm-prices table for groq. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<subtitle>Changes between public catalog snapshots. Dates indicate observations. Get hourly pricing and webhook alerts with LLM Prices Pro.</subtitle>
 <link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/groq.atom"/>
 <link href="https://tools.tensorust.com/llm-price-changes"/>
 <id>https://tools.tensorust.com/feeds/llm-prices/groq.atom</id>
-<updated>2026-12-16T12:49:01-05:00</updated>
+<updated>2026-12-26T21:40:32Z</updated>
 <author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
+<entry>
+<title>openai/gpt-oss-120b · input moved from $0.15 to $0.33 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-120b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/0dca284945e0d5da03af1e548d3d6e30fa5657ff017e92bf2064bebf99f6f943</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b · input moved from $0.15 to $0.33 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-120b · output moved from $0.6 to $0.71 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-120b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/103d8b830ef4badd6e2b64232b9fb22b082f7c863be2ccb7581f49959864137e</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b · output moved from $0.6 to $0.71 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-120b · cached input moved from $0.075 to $0.17 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-120b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/f9ee3de152d32c65f8bc87eb26ca40aefa2dd844ff98e3f0692482e790e81072</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b · cached input moved from $0.075 to $0.17 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-120b · batch input moved from $0.075 to $0.165 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-120b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/4b15986e52d9ae6980e67a2cc2904e96963e23316e0efdf202646e5ddf8e6188</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b · batch input moved from $0.075 to $0.165 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-120b · batch output moved from $0.3 to $0.355 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-120b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/fdabea922ad865b1721e7531ae99a551db5df04dd4312478e630dabadb17b081</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-120b · batch output moved from $0.3 to $0.355 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-20b · input moved from $0.075 to $0.17 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/8af2c30a9f683f24f14d52fbfb1c9d94f399ee4d92a7452ebe5354467a848a0e</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-20b · input moved from $0.075 to $0.17 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-20b · output moved from $0.3 to $0.36 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/e482969ce11c0103bd96a58e4476466c5a49388b497002c92b7b6727af610a72</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-20b · output moved from $0.3 to $0.36 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-20b · cached input moved from $0.0375 to $0.09 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/7e04482c15a5ae0b43d542ef8cb928cb18dc3ae810c9df834cf8eb1122ebae98</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-20b · cached input moved from $0.0375 to $0.09 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-20b · batch input moved from $0.0375 to $0.085 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/255aa5d0bff691b1ef066736b769539095df2a38f3b466eaecb15831074dade7</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-20b · batch input moved from $0.0375 to $0.085 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-20b · batch output moved from $0.15 to $0.18 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/cf01ff3891280207c4f7002c14d9088bcbc054d1abb0b1a9ff1a4099aee570cd</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-20b · batch output moved from $0.15 to $0.18 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-safeguard-20b · input moved from $0.075 to $0.17 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-safeguard-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/3d897b8af9934ba867786c2eb3d72afc858c94e9983edf0834332f78d7b57239</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-safeguard-20b · input moved from $0.075 to $0.17 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-safeguard-20b · output moved from $0.3 to $0.36 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-safeguard-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/6806ff156a1d0e0878e58c5384ae44d0128343813ce40de3ae13a9bce64fc3c8</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-safeguard-20b · output moved from $0.3 to $0.36 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>openai/gpt-oss-safeguard-20b · cached input moved from $0.0375 to $0.09 per 1M tokens</title>
+<link href="https://prices.tensorust.com/models/groq/openai/gpt-oss-safeguard-20b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>
+<id>tag:tensorust.com,2026:llm-price/snapshot/ad1396e8186f172b12aa3bb59e496fe69d2b3af84ff491d527ec7af503edf459</id>
+<updated>2026-12-26T21:40:32Z</updated>
+<category term="groq"/>
+<content type="html">&lt;p&gt;openai/gpt-oss-safeguard-20b · cached input moved from $0.0375 to $0.09 per 1M tokens.&lt;/p&gt;&lt;p&gt;Provider groq. Net change from the 2026-12-16 public catalog to 2026-12-26. The provider may have changed prices earlier.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://prices.tensorust.com/?channel=feed-groq&amp;amp;utm_source=feed-groq&amp;amp;utm_medium=rss&quot;&gt;Get hourly pricing and webhook alerts&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>qwen/qwen3.8-27b: newly listed at $0.8 in / $4 out per 1M tokens</title>
 <link href="https://prices.tensorust.com/models/groq/qwen/qwen3.8-27b?channel=feed-groq&amp;utm_source=feed-groq&amp;utm_medium=rss"/>

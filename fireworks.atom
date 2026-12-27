@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>LLM API price changes: fireworks</title>
-<subtitle>Every price change, new model and removal in the public llm-prices table for fireworks. Hourly prices and webhook alerts: llm-prices Pro.</subtitle>
+<subtitle>Changes between public catalog snapshots. Dates indicate observations. Get hourly pricing and webhook alerts with LLM Prices Pro.</subtitle>
 <link rel="self" href="https://tools.tensorust.com/feeds/llm-prices/fireworks.atom"/>
 <link href="https://tools.tensorust.com/llm-price-changes"/>
 <id>https://tools.tensorust.com/feeds/llm-prices/fireworks.atom</id>
-<updated>2026-12-16T12:49:01-05:00</updated>
+<updated>2026-12-26T21:40:32Z</updated>
 <author><name>Tensorust</name><uri>https://tensorust.com</uri></author>
 <entry>
 <title>accounts/fireworks/models/ultramarine-1-flash-us: newly listed at $0.15 in / $0.5 out per 1M tokens</title>
